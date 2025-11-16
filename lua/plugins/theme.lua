@@ -1,0 +1,1 @@
+/home/roman/.config/omarchy/current/theme/neovim.lua
